@@ -1,0 +1,326 @@
+{
+  "heading": "G9_Solving Word Problems involving Algebraic Fractions",
+  "topics": [
+    {
+      "heading": "Solving Word Problems involving Algebraic Fractions",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Read the following mathematical thought process: \"I think of a number, 'y'. I add 5 to it, and then I divide the entire result by 4. My final answer is 3.\" Which algebraic equation correctly represents this situation?"
+    ],
+    "options": [
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "y",
+            "denominator": "4"
+          }
+        },
+        " + 5 = 3"
+      ],
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "y + 5",
+            "denominator": "4"
+          }
+        },
+        " = 3"
+      ],
+      [
+        "y + ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "4"
+          }
+        },
+        " = 3"
+      ],
+      [
+        "4(y + 5) = 3"
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The sum of one-quarter of a number 'm' and one-fifth of the exact same number is equal to 18. State the missing denominators to complete the algebraic equation.<br>",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "m",
+          "denominator": "______"
+        }
+      },
+      " + ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "m",
+          "denominator": "______"
+        }
+      },
+      " = 18"
+    ],
+    "input": ["", ""],
+    "answer": ["4", "5"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "If the sum of one-quarter of a number and one-fifth of the same number is 18, what is the number?"
+    ],
+    "options": [
+      "30",
+      "40",
+      "50",
+      "20"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "When one-quarter of a certain number is subtracted from two-fifths of the exact same number, the result is 12. What is the number?"
+    ],
+    "options": [
+      "40",
+      "80",
+      "60",
+      "100"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "One-third of a number plus one-quarter of twice the same number is equal to 20. What is the number?"
+    ],
+    "options": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "One number is 8 larger than another number. One-quarter of the smaller number plus one-third of the larger number equals 12. Find the smaller number.<br>The smaller number is ______."
+    ],
+    "input": [""],
+    "answer": ["16"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Emma and Liam each start with the exact same amount of money. Noah takes one-fifth of Emma's money and one-quarter of Liam's money to buy a combined gift. If Noah collected $45 in total, how much money did Emma start with?"
+    ],
+    "options": [
+      "$80",
+      "$100",
+      "$120",
+      "$150"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "If 14 is added to a mystery number and the total sum is divided by 5, the result is equal to 6. What is the mystery number?"
+    ],
+    "options": [
+      "16",
+      "18",
+      "24",
+      "30"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "One number is exactly four times another number. The sum of their reciprocals is ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "5",
+          "denominator": "24"
+        }
+      },
+      ". What is the value of the smaller number?"
+    ],
+    "options": [
+      "4",
+      "6",
+      "24",
+      "30"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "One number is 5 greater than another number. When one-fourth of the larger number is subtracted from one-half of the smaller number, the result is 1. Find the smaller number."
+    ],
+    "options": [
+      "5",
+      "9",
+      "11",
+      "13"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "When 8 is subtracted from four times a certain number, and this entire result is divided by 3, the final answer is 8. Find the number.<br>The number is ______."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Consider two consecutive integers. The sum of one-third of the first integer and one-quarter of the next consecutive integer is 16. Find the first integer.<br>The first integer is ______."
+    ],
+    "input": [""],
+    "answer": ["27"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A mother is 24 years older than her daughter. Currently, one-third of the daughter's age is equal to one-seventh of the mother's age. What is the daughter's current age?"
+    ],
+    "options": [
+      "14",
+      "18",
+      "22",
+      "24"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "I think of a number, 'w'. I add 8 to the number and then divide the total by 5. This gives the exact same result as taking one-third of the original number 'w'. Find the value of 'w'."
+    ],
+    "options": [
+      "10",
+      "15",
+      "12",
+      "24"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "An empty water tank is being filled by two different pipes. Pipe A pumps enough water to fill ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "4"
+        }
+      },
+      " of the tank's total capacity. Pipe B pumps enough water to fill ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "1",
+          "denominator": "5"
+        }
+      },
+      " of the tank's total capacity. If the two pipes pumped a combined total of 900 litres into the tank, what is the full capacity of the tank?<br>The full capacity of the tank is ______ litres."
+    ],
+    "input": [""],
+    "answer": ["2000"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "The length of a rectangular garden is given by the algebraic expression (4x - 3) metres. The width of the garden is given by the fraction ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "x + 6",
+          "denominator": "2"
+        }
+      },
+      " metres. If the total perimeter of the garden is 54 metres, find the value of x."
+    ],
+    "options": [
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Using the rectangular garden from the previous question, what is the actual width of the garden in metres?<br>The width of the garden is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Consider two consecutive even integers. If one-fifth of the larger integer is subtracted from one-quarter of the smaller integer, the result is exactly 1. What is the value of the smaller integer?<br>The smaller integer is ______."
+    ],
+    "input": [""],
+    "answer": ["28"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Sarah spends one-fifth of her monthly salary on rent and one-quarter of her monthly salary on groceries. If she has $1100 left over for her savings and other expenses, what is her total monthly salary?"
+    ],
+    "options": [
+      "$1800",
+      "$2000",
+      "$2200",
+      "$2500"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A certain fraction has a denominator that is exactly 3 greater than its numerator. If the number 5 is added to both the numerator and the denominator, the newly formed fraction simplifies to ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "2",
+          "denominator": "3"
+        }
+      },
+      ". Find the original numerator."
+    ],
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 1
+  }
+
+
+]
+
+
+    }
+  ]
+}
